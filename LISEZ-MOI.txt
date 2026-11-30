@@ -1,0 +1,69 @@
+EXERCICES PHOTOSHOP
+
+
+Ce que contient le dossier
+
+  Exercice 1 - Du cube au projet.psd       A4 paysage, 3508 x 2480 px, 300 ppp
+  Exercice 2 - Coupe axonometrique.psd     3508 x 2192 px, 300 ppp
+  Polices                                  Roboto Condensed (exercice 1)
+
+
+Avant d'ouvrir
+
+Il faut Photoshop CS6 ou plus récent (toute version Creative Cloud convient).
+
+Installez les polices du dossier Polices. Sous Windows, sélectionnez tous les
+fichiers .ttf, clic droit puis Installer. Sur Mac, sélectionnez-les tous, double
+clic puis Installer. L'exercice 2 utilise Trebuchet MS, déjà présente sur
+Windows et sur Mac.
+
+
+Ouvrir
+
+Dans Photoshop, Fichier puis Ouvrir, et sélectionnez les deux fichiers PSD.
+Chacun s'ouvre dans son onglet. Si Photoshop propose de mettre à jour des
+calques de texte, acceptez.
+
+
+Exercice 1, changer les couleurs
+
+Les éléments sont rangés par couleur dans les groupes marqués d'un carré
+(CYAN, CORAIL, VERT, BLEU PÂLE, GRIS). Juste au-dessus de chaque groupe se
+trouve son calque COULEUR, rattaché au groupe (petite flèche vers le bas).
+
+  1. Dans la palette Calques, double-cliquez sur la vignette du calque COULEUR
+     voulu.
+  2. Choisissez la nouvelle couleur.
+
+Tout ce que contient le groupe change en même temps, formes, traits et textes.
+Pour colorer un seul élément autrement, glissez-le hors du groupe, au-dessus de
+son calque COULEUR, puis changez sa couleur.
+Pour le fond, double-cliquez sur la vignette du calque FOND. Les ombres et les
+reflets sont des calques transparents, ils suivent tout seuls la nouvelle
+couleur.
+
+
+Exercice 2, modifier
+
+  Arbres, bâtiment, lampadaires, oiseaux
+      Surfaces pleines, double clic sur la vignette du calque pour changer sa
+      couleur. Traits, sélectionnez le calque, prenez l'outil Forme (U) et
+      changez Contour dans la barre du haut. Les points se déplacent avec la
+      flèche blanche (sélection directe).
+
+  Volumes verts
+      Formes remplies d'un dégradé. Double clic sur la vignette pour régler la
+      couleur et la transparence.
+
+  Mentions CLASS
+      Calques de texte, à modifier avec l'outil Texte.
+
+
+À savoir
+
+Le pied de page de l'exercice 1 était illisible sur la photo. Il contient un
+texte à remplacer (PRÉNOM NOM, ATELIER).
+
+Le cadre de sélection en pointillés, le curseur, les reflets de l'écran et la
+marque au tableau visibles sur les photos ne font pas partie du dessin, ils ne
+sont pas reproduits.
